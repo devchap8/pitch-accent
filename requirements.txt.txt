@@ -1,4 +1,0 @@
-streamlit
-matplotlib
-joblib
-scikit-learn==VERSION
